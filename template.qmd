@@ -1,0 +1,24 @@
+---
+title: "My Document"
+author:
+  - name: First Author
+    affiliations:
+      - name: Organisation Name
+date: last-modified
+---
+
+## Introduction
+
+This is a docstyle starter document. Edit this file and run:
+
+```bash
+quarto render template.qmd
+```
+
+## Getting started
+
+1. Edit this QMD file with your content
+2. Customize `styles.css` for fonts, colours, and layout
+3. Run `quarto render template.qmd` to generate a styled Word document
+
+For more information, see the [docstyle documentation](https://github.com/DougManuel/docstyle).

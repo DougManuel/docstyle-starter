@@ -1,0 +1,8 @@
+# docstyle generated files
+_extensions/
+_docstyle/reference.docx
+_docstyle/reference.docx.hash
+_docstyle/page-config.json
+.quarto/
+output/
+*_files/

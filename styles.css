@@ -1,0 +1,82 @@
+/* docstyle preset: default
+ * Neutral starting point for custom documents
+ */
+
+/* ==============================================
+   PAGE LAYOUT
+   ============================================== */
+
+@page {
+  size: letter;
+  margin: 1in;
+}
+
+/* ==============================================
+   TYPOGRAPHY
+   ============================================== */
+
+body {
+  font-family: 'Arial', sans-serif;
+  font-size: 11pt;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: 16pt;
+  font-weight: bold;
+  margin-top: 18pt;
+  margin-bottom: 6pt;
+}
+
+h2 {
+  font-size: 14pt;
+  font-weight: bold;
+  margin-top: 12pt;
+  margin-bottom: 6pt;
+}
+
+h3 {
+  font-size: 12pt;
+  font-weight: bold;
+  margin-top: 12pt;
+  margin-bottom: 6pt;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 6pt;
+}
+
+/* ==============================================
+   TABLES
+   ============================================== */
+
+table {
+  font-size: 10pt;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  padding: 4pt 6pt;
+  border: 0.5pt solid #666;
+}
+
+th {
+  font-weight: bold;
+  background-color: #f0f0f0;
+}
+
+/* ==============================================
+   LISTS
+   ============================================== */
+
+ul, ol {
+  margin-top: 6pt;
+  margin-bottom: 6pt;
+  padding-left: 24pt;
+}
+
+li {
+  margin-bottom: 3pt;
+}
